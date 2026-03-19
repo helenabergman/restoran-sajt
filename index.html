@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaura</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<header>
+    <nav class="navbar" id="navbar">
+        <div class="logo">Restaura</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#history">About</a></li>
+            <li><a href="#special">Special</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+        <button class="reservation">Reservation</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="closeMobile()">Home</a>
+    <a href="#history" onclick="closeMobile()">About</a>
+    <a href="#special" onclick="closeMobile()">Special</a>
+    <a href="#menu" onclick="closeMobile()">Menu</a>
+    <a href="#footer" onclick="closeMobile()">Contact</a>
+    <button class="reservation" onclick="closeMobile()">Reservation</button>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-slider">
+
+        <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600&q=85')">
+            <div class="hero-text">
+                <h1>Welcome to Restaura</h1>
+                <h2>Delicious<br>Foods</h2>
+                <p>Fresh ingredients and amazing taste.</p>
+                <a href="#menu" class="hero-btn">Explore Menu</a>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=1600&q=85')">
+            <div class="hero-text">
+                <h1>Best Restaurant</h1>
+                <h2>Quality<br>& Taste</h2>
+                <p>Experience luxury dining.</p>
+                <a href="#menu" class="hero-btn">Explore Menu</a>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1546069901-eacef0df6022?w=1600&q=85')">
+            <div class="hero-text">
+                <h1>Healthy Meals</h1>
+                <h2>Fresh<br>Everyday</h2>
+                <p>Prepared by professional chefs.</p>
+                <a href="#menu" class="hero-btn">Explore Menu</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Dot indicators -->
+    <div class="slide-dots" id="slideDots">
+        <div class="slide-dot active"></div>
+        <div class="slide-dot"></div>
+        <div class="slide-dot"></div>
+    </div>
+</section>
+
+<!-- ABOUT / HISTORY -->
+<div class="history-section-wrap">
+    <div class="history" id="history">
+        <div class="history-left">
+            <div class="history-label">Our Story</div>
+            <h2>Restaurant<br><em>History</em></h2>
+            <div class="history-divider"></div>
+        </div>
+        <div class="history-right">
+            <p class="quote">Good food is the foundation of genuine happiness.</p>
+            <p class="history-text">
+                Our story began in 2005 when founder Marco Rossi opened a small kitchen with one simple goal — to serve honest, delicious food made from ingredients you can trust. What started as a neighborhood spot quickly became a gathering place for families, friends, and food lovers from across the city. Over the years we have grown, but our philosophy has never changed. Every dish that leaves our kitchen is made with the same care and passion as the very first one. We source our ingredients fresh every morning, work with local farmers and suppliers, and believe that great food starts long before it reaches the plate. Today, nearly two decades later, Restaura remains a family-run restaurant proud of its roots and excited about its future.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- SPECIALS -->
+<section class="special reveal" id="special">
+    <span class="special-label">Chef's Picks</span>
+    <h2>Specials Combo</h2>
+    <div class="special-container">
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&q=80" alt="Burger">
+            <h3>Burger</h3>
+            <span>$12.99</span>
+        </div>
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1712189726339-a304fd330cc7?q=80&w=1405&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chicken">
+            <h3>Chicken</h3>
+            <span>$14.99</span>
+        </div>
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" alt="Pizza">
+            <h3>Pizza</h3>
+            <span>$11.99</span>
+        </div>
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1600891964532-839fb6407dd1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Wings">
+            <h3>Wings</h3>
+            <span>$9.99</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+    <span class="menu-label">What We Serve</span>
+    <h2>Menu</h2>
+
+    <div class="menu-buttons">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="breakfast">Breakfast</button>
+        <button data-filter="lunch">Lunch</button>
+        <button data-filter="dinner">Dinner</button>
+    </div>
+
+    <div class="menu-gallery">
+
+        <div class="item breakfast">
+            <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=300&q=80" alt="American breakfast">
+            <div class="menu-text">
+                <h3>American Breakfast</h3>
+                <p>Eggs, sausages, bacon and seasonal salad.</p>
+            </div>
+        </div>
+
+        <div class="item breakfast">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=300&q=80" alt="Energy breakfast">
+            <div class="menu-text">
+                <h3>Energy Breakfast</h3>
+                <p>Fresh avocado with scrambled eggs and sausages.</p>
+            </div>
+        </div>
+
+        <div class="item breakfast">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=300&q=80" alt="Seafood breakfast">
+            <div class="menu-text">
+                <h3>Seafood Breakfast</h3>
+                <p>Fresh prawns with egg, potatoes and salad.</p>
+            </div>
+        </div>
+
+        <div class="item lunch">
+            <img src="https://images.unsplash.com/photo-1644377464190-b53f9eaa730a?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bomb lunch">
+            <div class="menu-text">
+                <h3>Bomb Lunch</h3>
+                <p>Chicken fillet with rice.</p>
+            </div>
+        </div>
+
+        <div class="item lunch">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=300&q=80" alt="Chinese mix">
+            <div class="menu-text">
+                <h3>Chinese Mix</h3>
+                <p>Meat in sweet and spicy sauce with rice and vegetables.</p>
+            </div>
+        </div>
+
+        <div class="item lunch">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=300&q=80" alt="Mix noodles">
+            <div class="menu-text">
+                <h3>Mix Noodles</h3>
+                <p>Noodles with pork in sauce and vegetables.</p>
+            </div>
+        </div>
+
+        <div class="item lunch">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=300&q=80" alt="Delicious lamb">
+            <div class="menu-text">
+                <h3>Delicious Lamb</h3>
+                <p>Soft lamb that melts in your mouth.</p>
+            </div>
+        </div>
+
+        <div class="item dinner">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300&q=80" alt="Pizza">
+            <div class="menu-text">
+                <h3>Pizza</h3>
+                <p>Hungarian pizza with fresh soft dough and ketchup.</p>
+            </div>
+        </div>
+
+        <div class="item dinner">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=300&q=80" alt="Burger">
+            <div class="menu-text">
+                <h3>Burger</h3>
+                <p>Double burger with meat and bacon, seasonal salad and sauce.</p>
+            </div>
+        </div>
+
+        <div class="item dinner">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=300&q=80" alt="Seasonal mix">
+            <div class="menu-text">
+                <h3>Seasonal Mix</h3>
+                <p>Fresh baked salmon with seasonal salad mix.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h3>Restaura</h3>
+            <p>We serve the best food made from fresh ingredients and prepared by professional chefs.</p>
+        </div>
+        <div class="footer-box">
+            <h3>Opening Hours</h3>
+            <p>Mon – Fri: 08:00 – 22:00</p>
+            <p>Saturday: 09:00 – 23:00</p>
+            <p>Sunday: Closed</p>
+        </div>
+        <div class="footer-box">
+            <h3>Contact</h3>
+            <p>Email: info@restaura.com</p>
+            <p>Phone: +381 000 000</p>
+            <p>Location: Serbia</p>
+        </div>
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Restaura — Designed by Helena</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
